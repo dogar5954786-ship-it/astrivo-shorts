@@ -23,17 +23,19 @@
         "science",
         "shorts"
       ],
-      "status": "review_sent",
+      "status": "approved",
       "style": "flat",
       "voice_at": "2026-11-28T06:08+05:00",
       "url": "https://github.com/dogar5954786-ship-it/astrivo-shorts/releases/download/videos/2026-11-26-2.mp4",
-      "seconds": 41.3
+      "seconds": 41.3,
+      "publish_at": "2026-12-02T11:30:00+05:00"
     }
   ],
   "review_thread_id": "1a23415312b6135b",
   "seen_msgs": [
     "1a21878e1e32ce19",
-    "1a218a552687753b"
+    "1a218a552687753b",
+    "1a23572b4175364a"
   ],
   "log": [
     "2026-11-26T21:10+05:00 Abdullah picked 2 (msg 1a21878e1e32ce19, sent 20:28), no notes",
@@ -106,7 +108,8 @@
     "2026-12-02T08:08+05:00 No reply yet in review thread 1a23415312b6135b or 12-02 topics thread 1a233fa07bfee3fc. Nothing to do",
     "2026-12-02T09:08+05:00 No reply yet in review thread 1a23415312b6135b or 12-02 topics thread 1a233fa07bfee3fc. Nothing to do",
     "2026-12-02T10:08+05:00 No reply yet in review thread 1a23415312b6135b or 12-02 topics thread 1a233fa07bfee3fc. Nothing to do",
-    "2026-12-02T11:08+05:00 No reply yet in review thread 1a23415312b6135b or 12-02 topics thread 1a233fa07bfee3fc. Nothing to do"
+    "2026-12-02T11:08+05:00 No reply yet in review thread 1a23415312b6135b or 12-02 topics thread 1a233fa07bfee3fc. Nothing to do",
+    "2026-12-02T12:10+05:00 'approve now' from Abdullah (msg 1a23572b4175364a, sent 11:30) -> approved, publish_at 11:30 PKT; uploading now"
   ],
   "problem_email_sent": "elevenlabs",
   "problem_thread_id": "1a218a552687753b",
