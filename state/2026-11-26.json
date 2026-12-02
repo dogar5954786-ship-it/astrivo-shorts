@@ -101,7 +101,8 @@
     "2026-11-29T21:08+05:00 Gmail still has no Zapier connection and YouTube is not enabled (only ElevenLabs). Review email for 2026-11-26-2 still waiting; topics 11-27/11-28/11-29 replies can't be checked. Already notified - not repeated",
     "2026-12-01T23:08+05:00 Gmail still has no Zapier connection and YouTube is not enabled (only ElevenLabs). Review email for 2026-11-26-2 still waiting; topics 11-30/12-01 replies can't be checked. Already notified - not repeated",
     "2026-12-02T05:12+05:00 Gmail + YouTube Zapier connections are back. Review email sent (thread 1a23415312b6135b, no attachment - file 29 MB too big), job -> review_sent. Email also says Nov 28 pick (1) was not made and Dec 2 topics wait for his reply. No topics emails exist for 11-29..12-01; 12-02 topics (thread 1a233fa07bfee3fc) has no reply yet",
-    "2026-12-02T06:08+05:00 No reply yet in review thread 1a23415312b6135b or 12-02 topics thread 1a233fa07bfee3fc. Nothing to do"
+    "2026-12-02T06:08+05:00 No reply yet in review thread 1a23415312b6135b or 12-02 topics thread 1a233fa07bfee3fc. Nothing to do",
+    "2026-12-02T07:08+05:00 No reply yet in review thread 1a23415312b6135b or 12-02 topics thread 1a233fa07bfee3fc. Nothing to do"
   ],
   "problem_email_sent": "elevenlabs",
   "problem_thread_id": "1a218a552687753b",
