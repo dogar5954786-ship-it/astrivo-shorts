@@ -23,19 +23,23 @@
         "science",
         "shorts"
       ],
-      "status": "rendering",
+      "status": "review_sent",
       "style": "flat",
-      "voice_at": "2026-12-03T06:14+05:00"
+      "voice_at": "2026-12-03T06:14+05:00",
+      "url": "https://github.com/dogar5954786-ship-it/astrivo-shorts/releases/download/videos/2026-12-03-1.mp4",
+      "seconds": 46.4
     }
   ],
-  "review_thread_id": null,
+  "review_thread_id": "1a2397b3fdcf5d0b",
   "seen_msgs": [
     "1a23952775336948",
-    "1a23977bb0fc0e62"
+    "1a23977bb0fc0e62",
+    "1a2397b3fdcf5d0b"
   ],
   "log": [
     "2026-12-03T06:15+05:00 Abdullah picked 1 (msg 1a23952775336948). Job 2026-12-03-1 written, previewed clean, voice made, pushed for render",
-    "2026-12-03T06:16+05:00 Got-it reply sent in topics thread"
+    "2026-12-03T06:16+05:00 Got-it reply sent in topics thread",
+    "2026-12-03T06:20+05:00 rendered (46.4 s), hook frames checked in real video, review email sent (thread 1a2397b3fdcf5d0b; too big to attach, link only)"
   ],
   "got_it_sent": true
 }
