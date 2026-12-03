@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-03-1",
+  "style": "flat",
+  "title": "How Fast You'd Run on Each Planet",
+  "voice_url": "https://zapier-dev-files.s3.amazonaws.com/cli-platform/20790/30LLOKAr-RI6KO6tGi4xRCoe5Hiby0GqpQ2ouLrSP0khLIanLyRZY6DiJRAxisLmjPd2VE0__uKouDpfWr-3wzD9Tz0OTNUo6KeFDFtH9qGyspmrnp-s7dFW2PcUcFiZQjGdb1Kq1APCEMM-davxRaBUrkF_tF_rP_HqqK8XOWQ",
+  "hook": {
+    "text": "HOW FAST COULD\nYOU RUN THERE?",
+    "y": 560
+  },
+  "highlight": [
+    "Jupiter",
+    "Moon",
+    "Mars",
+    "sixth",
+    "Nope",
+    "up",
+    "kangaroos",
+    "control",
+    "twist",
+    "ground",
+    "clouds",
+    "kilos"
+  ],
+  "music": {
+    "kind": "pulse",
+    "bpm": 104
+  },
+  "segments": [
+    {
+      "text": "Run on Jupiter, and your legs carry 177 kilos!"
+    },
+    {
+      "text": "Let's race a 70 kilo runner across the solar system."
+    },
+    {
+      "text": "First, the Moon. Gravity is just one sixth, so you weigh 12 kilos."
+    },
+    {
+      "text": "Sounds fast? Nope. Every push throws you up, not forward."
+    },
+    {
+      "text": "That's why Apollo astronauts hopped like kangaroos instead of sprinting."
+    },
+    {
+      "text": "On Mars, gravity is 38 percent. Long, bouncy strides, much easier to control."
+    },
+    {
+      "text": "Now Jupiter. 2.5 times Earth's gravity."
+    },
+    {
+      "text": "Each step slams down with 177 kilos. Your knees would beg you to stop."
+    },
+    {
+      "text": "But here's the twist: Jupiter has no ground at all."
+    },
+    {
+      "text": "You'd sink into its clouds before your first step."
+    }
+  ]
+}

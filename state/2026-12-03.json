@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-03",
+  "topics_thread_id": "1a2392072de61582",
+  "picks": [
+    1
+  ],
+  "notes": "",
+  "jobs": [
+    {
+      "id": "2026-12-03-1",
+      "topic_no": 1,
+      "title": "How Fast You'd Run on Each Planet",
+      "description": "We raced a runner across the solar system. On the Moon you bounce up instead of forward, on Mars you take long bouncy strides, and on Jupiter every step weighs 177 kg... if you could find the ground!\n\n#space #planets #jupiter #science #shorts",
+      "tags": [
+        "running on other planets",
+        "gravity on other planets",
+        "jupiter gravity",
+        "moon gravity",
+        "mars gravity",
+        "how fast could you run on the moon",
+        "planets",
+        "space facts",
+        "science",
+        "shorts"
+      ],
+      "status": "rendering",
+      "style": "flat",
+      "voice_at": "2026-12-03T06:14+05:00"
+    }
+  ],
+  "review_thread_id": null,
+  "seen_msgs": [
+    "1a23952775336948"
+  ],
+  "log": [
+    "2026-12-03T06:15+05:00 Abdullah picked 1 (msg 1a23952775336948). Job 2026-12-03-1 written, previewed clean, voice made, pushed for render"
+  ]
+}
