@@ -30,9 +30,12 @@
   ],
   "review_thread_id": null,
   "seen_msgs": [
-    "1a23e9e01cba04e4"
+    "1a23e9e01cba04e4",
+    "1a23ed4165b884c0"
   ],
   "log": [
-    "2026-12-04T07:13+05:00 Abdullah picked 1 (msg 1a23e9e01cba04e4, sent 06:14). Job 2026-12-04-1 written, previewed clean, voice made, pushed for render"
-  ]
+    "2026-12-04T07:13+05:00 Abdullah picked 1 (msg 1a23e9e01cba04e4, sent 06:14). Job 2026-12-04-1 written, previewed clean, voice made, pushed for render",
+    "2026-12-04T07:14+05:00 Got-it reply sent in topics thread"
+  ],
+  "got_it_sent": true
 }
