@@ -1,0 +1,56 @@
+{
+  "id": "2026-12-04-1",
+  "style": "flat",
+  "title": "What If the Dino Asteroid Missed?",
+  "voice_url": "https://zapier-dev-files.s3.amazonaws.com/cli-platform/20791/xl3MEGlWdLYBOjq-A9J8NCnWDDb2HKS3GxkWhnn1f1plzqwTCBUlSx1yPOLj8SQLfM2lRIjgD8IIan-NOX6Eg4UT1DShkS-FhGA9jUjcy8DZdefO1_nYTLFe8nzVz1Rt-4bHhpANp3h1P-yK1mSOV_Lfy3Y5k15_MFHgagbR7cI",
+  "hook": {
+    "text": "WHAT IF THE DINO\nASTEROID MISSED?",
+    "y": 300
+  },
+  "highlight": [
+    "dinosaurs",
+    "Dinosaurs",
+    "Mexico",
+    "billion",
+    "rewind",
+    "missed",
+    "tiny",
+    "humans",
+    "apes",
+    "cities",
+    "you"
+  ],
+  "music": {
+    "kind": "pulse",
+    "bpm": 102
+  },
+  "segments": [
+    {
+      "text": "What if the asteroid that killed the dinosaurs missed?"
+    },
+    {
+      "text": "66 million years ago, a 10 kilometer rock slammed into Mexico."
+    },
+    {
+      "text": "The blast hit like a billion atomic bombs. 3 out of 4 species died."
+    },
+    {
+      "text": "Now rewind, and let it fly past."
+    },
+    {
+      "text": "Dinosaurs keep ruling, just like they did for 165 million years."
+    },
+    {
+      "text": "Our ancestors stay tiny, shrew-sized animals hiding from giant predators."
+    },
+    {
+      "text": "No room to grow. That means no apes, no cities… no humans."
+    },
+    {
+      "text": "Instead, dinosaurs get 66 million more years to evolve."
+    },
+    {
+      "text": "So if that rock had missed… you wouldn't be here to ask what if."
+    }
+  ]
+}

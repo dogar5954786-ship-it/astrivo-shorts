@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-04",
+  "topics_thread_id": "1a23e469fcdbbd9b",
+  "picks": [
+    1
+  ],
+  "notes": "",
+  "jobs": [
+    {
+      "id": "2026-12-04-1",
+      "topic_no": 1,
+      "title": "What If the Dino Asteroid Missed?",
+      "description": "66 million years ago, a 10 km asteroid wiped out the dinosaurs. So what if it had flown right past Earth? Dinosaurs would keep ruling, our tiny ancestors would stay hiding... and you might not be here at all.\n\n#dinosaurs #asteroid #space #science #shorts",
+      "tags": [
+        "what if the asteroid missed",
+        "dinosaur asteroid",
+        "chicxulub",
+        "what if asteroid hit earth",
+        "dinosaur extinction",
+        "dinosaurs",
+        "asteroid impact",
+        "space facts",
+        "science",
+        "shorts"
+      ],
+      "status": "rendering",
+      "style": "flat",
+      "voice_at": "2026-12-04T07:13+05:00"
+    }
+  ],
+  "review_thread_id": null,
+  "seen_msgs": [
+    "1a23e9e01cba04e4"
+  ],
+  "log": [
+    "2026-12-04T07:13+05:00 Abdullah picked 1 (msg 1a23e9e01cba04e4, sent 06:14). Job 2026-12-04-1 written, previewed clean, voice made, pushed for render"
+  ]
+}
