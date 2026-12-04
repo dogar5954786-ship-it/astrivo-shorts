@@ -23,12 +23,15 @@
         "science",
         "shorts"
       ],
-      "status": "approved",
+      "status": "uploaded",
       "style": "flat",
       "voice_at": "2026-12-04T07:13+05:00",
       "url": "https://github.com/dogar5954786-ship-it/astrivo-shorts/releases/download/videos/2026-12-04-1.mp4",
       "seconds": 39.53,
-      "publish_at": "2026-12-04T07:18:58+05:00"
+      "publish_at": "2026-12-04T07:18:58+05:00",
+      "youtube_id": "X9mFGjHxANs",
+      "youtube_url": "https://youtube.com/shorts/X9mFGjHxANs",
+      "uploaded_at": "2026-12-04T08:08+05:00"
     }
   ],
   "review_thread_id": "1a23ed86d2cd91b0",
@@ -42,7 +45,8 @@
     "2026-12-04T07:13+05:00 Abdullah picked 1 (msg 1a23e9e01cba04e4, sent 06:14). Job 2026-12-04-1 written, previewed clean, voice made, pushed for render",
     "2026-12-04T07:14+05:00 Got-it reply sent in topics thread",
     "2026-12-04T07:19+05:00 rendered (39.5 s), hook frames checked in real video, review email sent (thread 1a23ed86d2cd91b0; too big to attach, link only)",
-    "2026-12-04T08:10+05:00 'approve now' from Abdullah (msg 1a23ed903558e2c8, sent 07:18) -> approved, publish_at 07:18 PKT; uploading now"
+    "2026-12-04T08:10+05:00 'approve now' from Abdullah (msg 1a23ed903558e2c8, sent 07:18) -> approved, publish_at 07:18 PKT; uploading now",
+    "2026-12-04T08:08+05:00 uploaded 2026-12-04-1 to YouTube (Astrivo, 'YouTube #3'): https://youtube.com/shorts/X9mFGjHxANs"
   ],
   "got_it_sent": true
 }
