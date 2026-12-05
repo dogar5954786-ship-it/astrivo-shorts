@@ -35,7 +35,8 @@
     "1a24510bfe2ac30b",
     "1a245436702fd93c",
     "1a24546c8bce7b5c",
-    "1a245a2074ff8d44"
+    "1a245a2074ff8d44",
+    "1a245acb4305a626"
   ],
   "log": [
     "2026-12-05T13:13+05:00 Abdullah picked 3 (no notes) at 12:17; job 2026-12-05-3 written, previewed clean, voice made, pushed for render",
@@ -43,7 +44,8 @@
     "2026-12-05T13:17+05:00 rendered (41 s), checked real hook frames: clean",
     "2026-12-05T13:18+05:00 review email sent (video too big to attach, link only)",
     "2026-12-05T14:08+05:00 check: review email for 2026-12-05-3 has no reply yet; 12-04 job uploaded. Nothing to do",
-    "2026-12-05T15:10+05:00 'approve 1 AM' from Abdullah (msg 1a245a2074ff8d44, sent 14:56) -> approved, publish_at 2026-12-06 01:00 PKT (1 AM had passed today). Note: no runs between midnight and ~5 AM, so upload will happen on the first run after 1 AM (~05:08)"
+    "2026-12-05T15:10+05:00 'approve 1 AM' from Abdullah (msg 1a245a2074ff8d44, sent 14:56) -> approved, publish_at 2026-12-06 01:00 PKT (1 AM had passed today). Note: no runs between midnight and ~5 AM, so upload will happen on the first run after 1 AM (~05:08)",
+    "2026-12-05T15:12+05:00 confirmation sent in review thread (msg 1a245acb4305a626), told him upload will happen ~05:10 since no night runs"
   ],
   "got_it_sent": true
 }
