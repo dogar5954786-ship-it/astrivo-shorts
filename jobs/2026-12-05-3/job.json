@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-05-3",
+  "style": "flat",
+  "title": "Why Is Space Silent?",
+  "voice_url": "https://zapier-dev-files.s3.amazonaws.com/cli-platform/20792/pX6mU2M5oEHxzTWUmqetvUQJvnXK7X8WNqou7pSL_1SKxGUvmOmftm-Q5d6d9scWUpDPx86TtshdMvtPq67NuBmfWm7GbtS5TFRahwkMxpiceZIN5XvcsqA-6kPINWhQbeK79p0gcpRdLzIqdjLkBSfngAN4MU8uNpzbtOQi7mQ",
+  "hook": {
+    "text": "WHY IS SPACE\nSILENT?",
+    "y": 230
+  },
+  "highlight": [
+    "nothing",
+    "push",
+    "dominoes",
+    "empty",
+    "atom",
+    "radio",
+    "light",
+    "hum",
+    "deep",
+    "silent"
+  ],
+  "music": {
+    "kind": "pulse",
+    "bpm": 98
+  },
+  "segments": [
+    {
+      "text": "This planet just exploded… and you heard nothing."
+    },
+    {
+      "text": "Sound is a push, passed from one air molecule to the next."
+    },
+    {
+      "text": "Like dominoes. Take the dominoes away, and the push stops dead."
+    },
+    {
+      "text": "And space has almost nothing to push."
+    },
+    {
+      "text": "Here, one sugar cube of air holds 25 billion billion molecules."
+    },
+    {
+      "text": "In deep space, the same cube holds about 1 atom."
+    },
+    {
+      "text": "So a planet could explode right next to you… and you'd hear nothing."
+    },
+    {
+      "text": "Astronauts talk by radio, because radio is light, and light needs no air."
+    },
+    {
+      "text": "But one black hole does hum… 57 octaves too deep for any ear."
+    }
+  ]
+}
