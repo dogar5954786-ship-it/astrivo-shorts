@@ -23,11 +23,14 @@
         "science shorts",
         "astrivo"
       ],
-      "status": "approved",
+      "status": "uploaded",
       "rendering_since": "2026-12-05T13:13+05:00",
       "url": "https://github.com/dogar5954786-ship-it/astrivo-shorts/releases/download/videos/2026-12-05-3.mp4",
       "seconds": 41.0,
-      "publish_at": "2026-12-06T01:00:00+05:00"
+      "publish_at": "2026-12-06T01:00:00+05:00",
+      "youtube_id": "VEL-X7eyOgA",
+      "youtube_url": "https://youtube.com/shorts/VEL-X7eyOgA",
+      "uploaded_at": "2026-12-06T05:08+05:00"
     }
   ],
   "review_thread_id": "1a24546c8bce7b5c",
@@ -53,7 +56,8 @@
     "2026-12-05T20:08+05:00 check: 2026-12-05-3 approved for 2026-12-06 01:00 PKT, no new replies in review thread. Nothing to do",
     "2026-12-05T21:08+05:00 check: 2026-12-05-3 approved for 2026-12-06 01:00 PKT, no new replies in review thread. Nothing to do",
     "2026-12-05T22:08+05:00 check: 2026-12-05-3 approved for 2026-12-06 01:00 PKT, no new replies in review thread. Nothing to do",
-    "2026-12-05T23:08+05:00 check: 2026-12-05-3 approved for 2026-12-06 01:00 PKT, no new replies in review thread. Nothing to do"
+    "2026-12-05T23:08+05:00 check: 2026-12-05-3 approved for 2026-12-06 01:00 PKT, no new replies in review thread. Nothing to do",
+    "2026-12-06T05:08+05:00 uploaded 2026-12-05-3 to YouTube (Astrivo, 'YouTube #3'): https://youtube.com/shorts/VEL-X7eyOgA (no new replies in review thread). 12-06 topics thread (1a2489304ea9888b) has no reply yet"
   ],
   "got_it_sent": true
 }
