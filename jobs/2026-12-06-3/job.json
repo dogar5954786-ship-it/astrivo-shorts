@@ -1,0 +1,59 @@
+{
+  "id": "2026-12-06-3",
+  "style": "flat",
+  "title": "What If Earth Left the Solar System?",
+  "voice_url": "https://zapier-dev-files.s3.amazonaws.com/cli-platform/20793/0O6WIGoqRT3yAkuz5E5pzI_YEpY2sIbs0b8IG4q_8sOZ-KvX8oFQSKpH_FRVmGnOuZjcbp7-TsBuYuARXOnQGqt2fE6SnvOn0BG-53J6uFVDe8gkNnY7P5cBw4cxSEFdNfShDXWUwp0FZZmPFJKuTd9zTFHMgcoJYS0MCLLUH3w",
+  "hook": {
+    "text": "WHAT IF EARTH\nLEFT THE SUN?",
+    "y": 210
+  },
+  "highlight": [
+    "kicked",
+    "rogue",
+    "flings",
+    "dark",
+    "freezing",
+    "dies",
+    "snow",
+    "liquid",
+    "heat",
+    "life",
+    "billions"
+  ],
+  "music": {
+    "kind": "pulse",
+    "bpm": 100
+  },
+  "segments": [
+    {
+      "text": "Earth just got kicked out of the Solar System."
+    },
+    {
+      "text": "A rogue planet flies past, and its gravity flings us into deep space."
+    },
+    {
+      "text": "The Sun shrinks to a tiny dot, and the sky goes dark."
+    },
+    {
+      "text": "In just 1 week, the whole planet falls below freezing."
+    },
+    {
+      "text": "The oceans ice over, and everything on the surface dies."
+    },
+    {
+      "text": "After 1 year? Minus 73 degrees."
+    },
+    {
+      "text": "Then even the air freezes… and falls as snow."
+    },
+    {
+      "text": "But deep under the ice, the oceans stay liquid, warmed by Earth's own heat."
+    },
+    {
+      "text": "Life could survive down there, around hot vents in total darkness."
+    },
+    {
+      "text": "And billions of rogue planets like that may be drifting through space right now."
+    }
+  ]
+}
