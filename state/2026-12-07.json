@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-07",
+ "topics_thread_id": "1a24db997c962a50",
+ "picks": [
+  1
+ ],
+ "notes": "",
+ "jobs": [
+  {
+   "id": "2026-12-07-1",
+   "topic_no": 1,
+   "title": "What If Jupiter Replaced the Moon?",
+   "description": "What if giant Jupiter sat where our Moon is? It would fill the sky, pull the oceans into walls of water, and turn Earth into a volcanic moon like Io.\n\n#shorts #space #jupiter #science #astronomy",
+   "tags": [
+    "what if jupiter replaced the moon",
+    "jupiter instead of moon",
+    "what if the moon",
+    "jupiter",
+    "moon swap",
+    "tides",
+    "space facts",
+    "astronomy",
+    "science shorts",
+    "astrivo"
+   ],
+   "status": "rendering",
+   "style": "flat",
+   "voice_at": "2026-12-07T05:12+05:00",
+   "rendering_since": "2026-12-07T05:14+05:00"
+  }
+ ],
+ "review_thread_id": null,
+ "seen_msgs": [
+  "1a24dba2ab133a21"
+ ],
+ "log": [
+  "2026-12-07T05:14+05:00 Abdullah picked topic 1 (msg 1a24dba2ab133a21, no notes). Job 2026-12-07-1 written (94 words, 10 segments, flat style, cold open on the x26,000 tide wall), previewed clean, voice made, pushed for render"
+ ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "2026-12-07-1",
+  "style": "flat",
+  "title": "What If Jupiter Replaced the Moon?",
+  "voice_url": "https://zapier-dev-files.s3.amazonaws.com/cli-platform/20794/wERsO2QF4dhQO2FJ5Ytwvd_STOIKnfEAdavmu7wcZendxt-sZj0GlmgwJjBui8m6CFRDIZ-z7kV4Us32SQLzVSvGobwS958LGrY2dz1xM8LT3wC7FIVZXd6Ni2Z6E52gXOvkDIVRoGa_AxszZAbgUKOSSV_8owsd43piXU-o2ww",
+  "hook": {
+    "text": "WHAT IF JUPITER\nWAS OUR MOON?",
+    "y": 180
+  },
+  "highlight": [
+    "Jupiter",
+    "walls",
+    "heavier",
+    "moon",
+    "oceans",
+    "bulge",
+    "drowns",
+    "volcanoes",
+    "Io",
+    "volcanic",
+    "tiny"
+  ],
+  "music": {
+    "kind": "pulse",
+    "bpm": 100
+  },
+  "segments": [
+    {
+      "text": "Swap the Moon for Jupiter… and oceans become walls."
+    },
+    {
+      "text": "Jupiter is 40 times wider than the Moon."
+    },
+    {
+      "text": "Same distance? It fills the sky like 1,600 full Moons."
+    },
+    {
+      "text": "And it's 318 times heavier than Earth."
+    },
+    {
+      "text": "So Earth becomes its moon, circling it every 37 hours."
+    },
+    {
+      "text": "Its gravity grabs our oceans and drags them into a giant bulge."
+    },
+    {
+      "text": "Tides? 26,000 times stronger. Every coastal city drowns."
+    },
+    {
+      "text": "The squeezing heats Earth's insides, and volcanoes erupt everywhere."
+    },
+    {
+      "text": "We'd become like Io, the most volcanic world in the Solar System."
+    },
+    {
+      "text": "So tonight, look up and thank our tiny Moon."
+    }
+  ]
+}
