@@ -23,24 +23,27 @@
     "science shorts",
     "astrivo"
    ],
-   "status": "review_sent",
+   "status": "approved",
    "style": "flat",
    "voice_at": "2026-12-07T05:12+05:00",
    "rendering_since": "2026-12-07T05:14+05:00",
    "url": "https://github.com/dogar5954786-ship-it/astrivo-shorts/releases/download/videos/2026-12-07-1.mp4",
-   "seconds": 42.83
+   "seconds": 42.83,
+   "publish_at": "2026-12-07T05:42:00+05:00"
   }
  ],
  "review_thread_id": "1a24ddbe8b700535",
  "seen_msgs": [
   "1a24dba2ab133a21",
   "1a24dd897ebe5738",
-  "1a24ddbe8b700535"
+  "1a24ddbe8b700535",
+  "1a24df3b6d4b7c33"
  ],
  "log": [
   "2026-12-07T05:14+05:00 Abdullah picked topic 1 (msg 1a24dba2ab133a21, no notes). Job 2026-12-07-1 written (94 words, 10 segments, flat style, cold open on the x26,000 tide wall), previewed clean, voice made, pushed for render",
   "2026-12-07T05:16+05:00 'Got it' reply sent in topics thread",
-  "2026-12-07T05:20+05:00 rendered (42.83 s); hook frames of the real video checked OK; review email sent without attachment (31.6 MB, over Gmail's 25 MB limit), thread 1a24ddbe8b700535"
+  "2026-12-07T05:20+05:00 rendered (42.83 s); hook frames of the real video checked OK; review email sent without attachment (31.6 MB, over Gmail's 25 MB limit), thread 1a24ddbe8b700535",
+  "2026-12-07T06:09+05:00 'approve now' from Abdullah (msg 1a24df3b6d4b7c33, sent 05:42) -> approved, publish_at now"
  ],
  "got_it_sent": true
 }
