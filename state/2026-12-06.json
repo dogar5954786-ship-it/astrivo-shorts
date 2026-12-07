@@ -1,64 +1,65 @@
 {
- "date": "2026-12-06",
- "topics_thread_id": "1a2489304ea9888b",
- "picks": [
-  3
- ],
- "notes": "",
- "jobs": [
-  {
-   "id": "2026-12-06-3",
-   "topic_no": 3,
-   "title": "What If Earth Left the Solar System?",
-   "description": "What if a rogue planet flew past and flung Earth out of the Solar System? The Sun would shrink to a dot, the oceans would freeze, and even the air would fall as snow. But life might still survive deep under the ice.\n\n#shorts #space #earth #science #astronomy",
-   "tags": [
-    "what if earth left the solar system",
-    "rogue planet",
-    "earth ejected from solar system",
-    "what if earth lost the sun",
-    "frozen earth",
-    "space facts",
-    "astronomy",
-    "science shorts",
-    "what if",
-    "astrivo"
-   ],
-   "status": "review_sent",
-   "style": "flat",
-   "voice_at": "2026-12-06T16:12+05:00",
-   "rendering_since": "2026-12-06T16:13+05:00",
-   "url": "https://github.com/dogar5954786-ship-it/astrivo-shorts/releases/download/videos/2026-12-06-3.mp4",
-   "seconds": 42.77
-  }
- ],
- "review_thread_id": "1a24b110010533d1",
- "seen_msgs": [
-  "1a24adb816180403",
-  "1a24b0dc0c2218e0",
-  "1a24b110010533d1"
- ],
- "log": [
-  "2026-12-06T16:12+05:00 Abdullah picked 3 (no notes, msg 1a24adb816180403 sent 15:17); job 2026-12-06-3 written, previewed clean, voice made, pushed for render",
-  "2026-12-06T16:14+05:00 Got it reply sent in topics thread",
-  "2026-12-06T16:16+05:00 rendered (42.8 s), checked real hook frames: clean",
-  "2026-12-06T16:17+05:00 review email sent (thread 1a24b110010533d1, with attachment link)",
-  "2026-12-06T17:08+05:00 check: review thread 1a24b110010533d1 has no reply yet; nothing to upload. Nothing to do",
-  "2026-12-06T18:08+05:00 check: review thread 1a24b110010533d1 has no reply yet; nothing to upload. Nothing to do",
-  "2026-12-06T19:09+05:00 check: review thread 1a24b110010533d1 has no reply yet; nothing to upload. Nothing to do",
-  "2026-12-06T20:08+05:00 check: review thread 1a24b110010533d1 has no reply yet; nothing to upload. Nothing to do",
-  "2026-12-06T21:08+05:00 check: review thread 1a24b110010533d1 has no reply yet; nothing to upload. Nothing to do",
-  "2026-12-06T22:08+05:00 check: review thread 1a24b110010533d1 has no reply yet; nothing to upload. Nothing to do",
-  "2026-12-06T23:08+05:00 check: review thread 1a24b110010533d1 has no reply yet; nothing to upload. Nothing to do",
-  "2026-12-07T05:14+05:00 check: review thread 1a24b110010533d1 still has no reply; nothing to upload",
-  "2026-12-07T06:09+05:00 check: review thread 1a24b110010533d1 still has no reply; nothing to upload",
-  "2026-12-07T07:10+05:00 check: review thread 1a24b110010533d1 still has no reply; nothing to upload",
-  "2026-12-07T08:09+05:00 check: review thread 1a24b110010533d1 still has no reply; nothing to upload",
-  "2026-12-07T09:08+05:00 check: review thread 1a24b110010533d1 still has no reply; nothing to upload",
-  "2026-12-07T10:08+05:00 check: review thread 1a24b110010533d1 still has no reply; nothing to upload",
-  "2026-12-07T11:08+05:00 check: review thread 1a24b110010533d1 still has no reply; nothing to upload",
-  "2026-12-07T12:08+05:00 check: review thread 1a24b110010533d1 still has no reply; nothing to upload",
-  "2026-12-07T13:08+05:00 check: review thread 1a24b110010533d1 still has no reply; nothing to upload",
-  "2026-12-07T14:08+05:00 check: review thread 1a24b110010533d1 still has no reply; nothing to upload"
- ],
- "got_it_sent": true
+  "date": "2026-12-06",
+  "topics_thread_id": "1a2489304ea9888b",
+  "picks": [
+    3
+  ],
+  "notes": "",
+  "jobs": [
+    {
+      "id": "2026-12-06-3",
+      "topic_no": 3,
+      "title": "What If Earth Left the Solar System?",
+      "description": "What if a rogue planet flew past and flung Earth out of the Solar System? The Sun would shrink to a dot, the oceans would freeze, and even the air would fall as snow. But life might still survive deep under the ice.\n\n#shorts #space #earth #science #astronomy",
+      "tags": [
+        "what if earth left the solar system",
+        "rogue planet",
+        "earth ejected from solar system",
+        "what if earth lost the sun",
+        "frozen earth",
+        "space facts",
+        "astronomy",
+        "science shorts",
+        "what if",
+        "astrivo"
+      ],
+      "status": "review_sent",
+      "style": "flat",
+      "voice_at": "2026-12-06T16:12+05:00",
+      "rendering_since": "2026-12-06T16:13+05:00",
+      "url": "https://github.com/dogar5954786-ship-it/astrivo-shorts/releases/download/videos/2026-12-06-3.mp4",
+      "seconds": 42.77
+    }
+  ],
+  "review_thread_id": "1a24b110010533d1",
+  "seen_msgs": [
+    "1a24adb816180403",
+    "1a24b0dc0c2218e0",
+    "1a24b110010533d1"
+  ],
+  "log": [
+    "2026-12-06T16:12+05:00 Abdullah picked 3 (no notes, msg 1a24adb816180403 sent 15:17); job 2026-12-06-3 written, previewed clean, voice made, pushed for render",
+    "2026-12-06T16:14+05:00 Got it reply sent in topics thread",
+    "2026-12-06T16:16+05:00 rendered (42.8 s), checked real hook frames: clean",
+    "2026-12-06T16:17+05:00 review email sent (thread 1a24b110010533d1, with attachment link)",
+    "2026-12-06T17:08+05:00 check: review thread 1a24b110010533d1 has no reply yet; nothing to upload. Nothing to do",
+    "2026-12-06T18:08+05:00 check: review thread 1a24b110010533d1 has no reply yet; nothing to upload. Nothing to do",
+    "2026-12-06T19:09+05:00 check: review thread 1a24b110010533d1 has no reply yet; nothing to upload. Nothing to do",
+    "2026-12-06T20:08+05:00 check: review thread 1a24b110010533d1 has no reply yet; nothing to upload. Nothing to do",
+    "2026-12-06T21:08+05:00 check: review thread 1a24b110010533d1 has no reply yet; nothing to upload. Nothing to do",
+    "2026-12-06T22:08+05:00 check: review thread 1a24b110010533d1 has no reply yet; nothing to upload. Nothing to do",
+    "2026-12-06T23:08+05:00 check: review thread 1a24b110010533d1 has no reply yet; nothing to upload. Nothing to do",
+    "2026-12-07T05:14+05:00 check: review thread 1a24b110010533d1 still has no reply; nothing to upload",
+    "2026-12-07T06:09+05:00 check: review thread 1a24b110010533d1 still has no reply; nothing to upload",
+    "2026-12-07T07:10+05:00 check: review thread 1a24b110010533d1 still has no reply; nothing to upload",
+    "2026-12-07T08:09+05:00 check: review thread 1a24b110010533d1 still has no reply; nothing to upload",
+    "2026-12-07T09:08+05:00 check: review thread 1a24b110010533d1 still has no reply; nothing to upload",
+    "2026-12-07T10:08+05:00 check: review thread 1a24b110010533d1 still has no reply; nothing to upload",
+    "2026-12-07T11:08+05:00 check: review thread 1a24b110010533d1 still has no reply; nothing to upload",
+    "2026-12-07T12:08+05:00 check: review thread 1a24b110010533d1 still has no reply; nothing to upload",
+    "2026-12-07T13:08+05:00 check: review thread 1a24b110010533d1 still has no reply; nothing to upload",
+    "2026-12-07T14:08+05:00 check: review thread 1a24b110010533d1 still has no reply; nothing to upload",
+    "2026-12-07T15:08+05:00 check: review thread 1a24b110010533d1 still has no reply; nothing to upload"
+  ],
+  "got_it_sent": true
 }
