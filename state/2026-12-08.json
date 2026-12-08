@@ -23,13 +23,16 @@
     "science shorts",
     "astrivo"
    ],
-   "status": "approved",
+   "status": "uploaded",
    "style": "flat",
    "voice_at": "2026-12-08T05:12+05:00",
    "rendering_since": "2026-12-08T05:13+05:00",
    "url": "https://github.com/dogar5954786-ship-it/astrivo-shorts/releases/download/videos/2026-12-08-1.mp4",
    "seconds": 39.33,
-   "publish_at": "2026-12-08T18:00:00+05:00"
+   "publish_at": "2026-12-08T18:00:00+05:00",
+   "youtube_id": "WC4MVp-hTHc",
+   "youtube_url": "https://youtube.com/shorts/WC4MVp-hTHc",
+   "uploaded_at": "2026-12-08T18:08+05:00"
   }
  ],
  "review_thread_id": "1a25302ff2c7880c",
@@ -38,7 +41,8 @@
   "1a252fecea38e1a6",
   "1a25302ff2c7880c",
   "1a2532c941126e36",
-  "1a25331445f217e3"
+  "1a25331445f217e3",
+  "1a255c4d2b5551d1"
  ],
  "log": [
   "2026-12-08T05:13+05:00 Abdullah picked topic 1 (msg 1a252e3780dd8321, no notes). Job 2026-12-08-1 written (91 words, 10 segments, flat style, cold open on Saturn bobbing back up), previewed clean, voice made, pushed for render",
@@ -55,7 +59,8 @@
   "2026-12-08T14:09+05:00 check: no new replies; upload waits for 18:00 PKT",
   "2026-12-08T15:09+05:00 check: no new replies; upload waits for 18:00 PKT",
   "2026-12-08T16:09+05:00 check: no new replies; upload waits for 18:00 PKT",
-  "2026-12-08T17:08+05:00 check: no new replies; upload waits for 18:00 PKT"
+  "2026-12-08T17:08+05:00 check: no new replies; upload waits for 18:00 PKT",
+  "2026-12-08T18:08+05:00 uploaded 2026-12-08-1 to YouTube (Astrivo, 'YouTube #3'): https://youtube.com/shorts/WC4MVp-hTHc; confirmation sent in review thread (msg 1a255c4d2b5551d1)"
  ],
  "got_it_sent": true
 }
