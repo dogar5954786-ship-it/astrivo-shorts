@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-08-1",
+  "style": "flat",
+  "title": "Which Planet Would Float in Water?",
+  "voice_url": "https://zapier-dev-files.s3.amazonaws.com/cli-platform/20795/TuZ5WMyOntTVYVlpxol5MFCM7ysdbRYXycockR7vZG4Kv3MoY5Up8AcY0t2VL1FobME8v5hKgzkEaHkVMKY4_VpSvMGTev71MiwtLcYrOuqTpmsKVQdMvTv7EBKYnDI1xRpuwiFwGK-Mm6OGMBdL5s6Dhfg8TFQlx60kpQKcVSU",
+  "hook": {
+    "text": "ONLY ONE PLANET\nWOULD FLOAT!",
+    "y": 300
+  },
+  "highlight": [
+    "one",
+    "floats",
+    "bathtub",
+    "Earth",
+    "sinks",
+    "Jupiter",
+    "gas",
+    "Saturn",
+    "bobs",
+    "lighter",
+    "twist",
+    "spread",
+    "imagination"
+  ],
+  "music": {
+    "kind": "pulse",
+    "bpm": 104
+  },
+  "segments": [
+    {
+      "text": "Drop every planet in water, and only one floats."
+    },
+    {
+      "text": "But first, you'd need a bathtub 300,000 kilometers wide."
+    },
+    {
+      "text": "Earth goes in first, and sinks like a stone."
+    },
+    {
+      "text": "It's 5.5 times denser than water."
+    },
+    {
+      "text": "Mercury, Venus, Mars, Uranus, Neptune? Down they go."
+    },
+    {
+      "text": "Even giant Jupiter sinks, and it's mostly gas!"
+    },
+    {
+      "text": "Then Saturn splashes in… and bobs right back up!"
+    },
+    {
+      "text": "It's 95 times heavier than Earth, but 30% lighter than water."
+    },
+    {
+      "text": "But the twist? In a real tub, Saturn's gas would just spread out."
+    },
+    {
+      "text": "So only Saturn floats… and only in your imagination."
+    }
+  ]
+}

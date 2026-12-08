@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-08",
+ "topics_thread_id": "1a252df9db82950e",
+ "picks": [
+  1
+ ],
+ "notes": "",
+ "jobs": [
+  {
+   "id": "2026-12-08-1",
+   "topic_no": 1,
+   "title": "Which Planet Would Float in Water?",
+   "description": "If you dropped every planet into a giant bathtub, only one would float: Saturn! It is 95 times heavier than Earth but lighter than water.\n\n#shorts #space #saturn #planets #science",
+   "tags": [
+    "which planet would float in water",
+    "saturn floats in water",
+    "saturn density",
+    "planets in water",
+    "planet comparison",
+    "saturn",
+    "space facts",
+    "astronomy",
+    "science shorts",
+    "astrivo"
+   ],
+   "status": "rendering",
+   "style": "flat",
+   "voice_at": "2026-12-08T05:12+05:00",
+   "rendering_since": "2026-12-08T05:13+05:00"
+  }
+ ],
+ "review_thread_id": null,
+ "seen_msgs": [
+  "1a252e3780dd8321"
+ ],
+ "log": [
+  "2026-12-08T05:13+05:00 Abdullah picked topic 1 (msg 1a252e3780dd8321, no notes). Job 2026-12-08-1 written (91 words, 10 segments, flat style, cold open on Saturn bobbing back up), previewed clean, voice made, pushed for render"
+ ]
+}
