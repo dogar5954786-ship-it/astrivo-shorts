@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-09",
+  "topics_thread_id": "1a25806217d621f6",
+  "picks": [
+    1
+  ],
+  "notes": "",
+  "jobs": [
+    {
+      "id": "2026-12-09-1",
+      "topic_no": 1,
+      "title": "What If Gravity Turned Off for 1 Second?",
+      "description": "What if gravity switched off for just one second? The ground springs up, the air starts leaking into space, and Earth flies off its orbit... by 3 millimeters.\n\n#shorts #space #gravity #science #whatif",
+      "tags": [
+        "what if gravity turned off",
+        "gravity turned off for 1 second",
+        "no gravity",
+        "what if gravity disappeared",
+        "gravity",
+        "earth orbit",
+        "space facts",
+        "science shorts",
+        "astronomy",
+        "astrivo"
+      ],
+      "status": "rendering",
+      "style": "flat",
+      "voice_at": "2026-12-09T07:13+05:00",
+      "rendering_since": "2026-12-09T07:14+05:00"
+    }
+  ],
+  "review_thread_id": null,
+  "seen_msgs": [
+    "1a2588683d68bed7"
+  ],
+  "log": [
+    "2026-12-09T07:14+05:00 Abdullah picked topic 1 (msg 1a2588683d68bed7, no notes). Job 2026-12-09-1 written (105 words, 10 segments, flat style, cold open on everything floating off the street), previewed clean, voice made, pushed for render"
+  ]
+}

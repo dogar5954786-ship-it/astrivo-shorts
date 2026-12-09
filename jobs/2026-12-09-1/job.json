@@ -1,0 +1,62 @@
+{
+  "id": "2026-12-09-1",
+  "style": "flat",
+  "title": "What If Gravity Turned Off for 1 Second?",
+  "voice_url": "https://zapier-dev-files.s3.amazonaws.com/cli-platform/20796/ZhYnXs9w95upWNpi-PhoRxzntd4CfZBzxToZjWLTBOy1d0EWoTGgtN_uTvZWb58Zam75jRNu61XWRuRKHDQ10KkyYgF2LZa1k51pBi-RKgRRjQZFVXZVkEUBZW_rg39eZVdFa4L0fZK7m7hpRRudV3Q9hsOyzseqKa-WVSERc2k",
+  "hook": {
+    "text": "GRAVITY OFF\nFOR 1 SECOND?",
+    "y": 330
+  },
+  "highlight": [
+    "gravity",
+    "ground",
+    "springs",
+    "mattress",
+    "upward",
+    "molecules",
+    "leaking",
+    "space",
+    "expand",
+    "Earth",
+    "straight",
+    "snaps",
+    "drops",
+    "nothing"
+  ],
+  "music": {
+    "kind": "pulse",
+    "bpm": 102
+  },
+  "segments": [
+    {
+      "text": "Gravity just switched off… for one second."
+    },
+    {
+      "text": "First, the ground under your feet springs back up, like a squeezed mattress."
+    },
+    {
+      "text": "You and the cars start to drift upward."
+    },
+    {
+      "text": "Above you, air molecules zip around at 1,700 kilometers per hour."
+    },
+    {
+      "text": "With nothing holding them down, the sky starts leaking into space."
+    },
+    {
+      "text": "Deep below, rock crushed by 3.6 million atmospheres starts to expand."
+    },
+    {
+      "text": "And Earth itself? It's racing around the Sun at 107,000 kilometers per hour."
+    },
+    {
+      "text": "Without gravity, it flies off in a straight line!"
+    },
+    {
+      "text": "But in one second, it drifts off course by just 3 millimeters."
+    },
+    {
+      "text": "Then gravity snaps back, and everything drops… like nothing happened."
+    }
+  ]
+}
