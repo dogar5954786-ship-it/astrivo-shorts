@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-10-1",
+  "style": "flat",
+  "title": "Does the Moon Protect Earth?",
+  "voice_url": "https://zapier-dev-files.s3.amazonaws.com/cli-platform/20797/ut248AAkYvBjwHqZdgU-HRCbTK9msKWHveRAP1uHRpY2j45tpZSiT5ey29Dd7B1AzZszmQEvdsSBnVZqYZMdr14PcV7SllY4tM0b3DNAH2MokxUh-iGNN4RKPaCS37JU6Lcfu06zkXqtUbiHduC6ICk1KaCHTkl_v2MbG9YywnM",
+  "hook": {
+    "text": "DOES THE MOON\nPROTECT EARTH?",
+    "y": 230
+  },
+  "highlight": [
+    "Moon",
+    "craters",
+    "shielding",
+    "erased",
+    "scars",
+    "billions",
+    "shield",
+    "tiny",
+    "target",
+    "gravity",
+    "burns",
+    "sky"
+  ],
+  "music": {
+    "kind": "pulse",
+    "bpm": 102
+  },
+  "segments": [
+    {
+      "text": "Does the Moon really take hits for Earth?"
+    },
+    {
+      "text": "Its face has over 1 million craters wider than a kilometer."
+    },
+    {
+      "text": "Earth has only about 200. So the Moon is shielding us… right?"
+    },
+    {
+      "text": "Not really. Earth got hit even more, but rain, wind and moving plates erased the scars."
+    },
+    {
+      "text": "The Moon has no air, so every scar stays for billions of years."
+    },
+    {
+      "text": "And as a shield? It's tiny."
+    },
+    {
+      "text": "Earth is a target 13 times bigger, and its gravity pulls rocks in."
+    },
+    {
+      "text": "Every day, about 100 tons of space dust and rock hit our planet."
+    },
+    {
+      "text": "Most of it burns up in the air above you."
+    },
+    {
+      "text": "So our real shield isn't the Moon… it's the sky."
+    }
+  ]
+}

@@ -1,7 +1,9 @@
 {
   "date": "2026-12-10",
   "topics_thread_id": "1a25d2c68ad452ae",
-  "picks": [],
+  "picks": [
+    1
+  ],
   "notes": "",
   "review_thread_id": null,
   "log": [
@@ -13,6 +15,34 @@
     "2026-12-10T13:08+05:00 check: no reply from Abdullah in topics thread yet; nothing to do",
     "2026-12-10T14:08+05:00 check: no reply from Abdullah in topics thread yet; nothing to do",
     "2026-12-10T15:08+05:00 check: no reply from Abdullah in topics thread yet; nothing to do",
-    "2026-12-10T16:08+05:00 check: no reply from Abdullah in topics thread yet; nothing to do"
+    "2026-12-10T16:08+05:00 check: no reply from Abdullah in topics thread yet; nothing to do",
+    "2026-12-10T17:13+05:00 Abdullah picked topic 1 (msg 1a25fd6eda0f45cd, sent 17:04, no notes). Job 2026-12-10-1 written (112 words, 10 segments, flat style, cold open on the asteroid smashing into the Moon), previewed clean, voice made, pushed for render"
+  ],
+  "jobs": [
+    {
+      "id": "2026-12-10-1",
+      "topic_no": 1,
+      "title": "Does the Moon Protect Earth?",
+      "description": "The Moon has over 1 million craters, Earth only about 200. So is the Moon our shield? Not really. Earth is a 13 times bigger target, and our real shield is the sky above us.\n\n#shorts #moon #space #asteroid #science",
+      "tags": [
+        "does the moon protect earth",
+        "moon craters",
+        "moon shield",
+        "asteroid impact",
+        "why does the moon have craters",
+        "earth craters",
+        "space facts",
+        "astronomy",
+        "science shorts",
+        "astrivo"
+      ],
+      "status": "rendering",
+      "style": "flat",
+      "voice_at": "2026-12-10T17:12+05:00",
+      "rendering_since": "2026-12-10T17:13+05:00"
+    }
+  ],
+  "seen_msgs": [
+    "1a25fd6eda0f45cd"
   ]
 }
